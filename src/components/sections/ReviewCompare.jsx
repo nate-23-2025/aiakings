@@ -1,4 +1,5 @@
 import { X, ArrowRight } from 'lucide-react';
+import { BOOKING_ON } from '../../config/booking';
 import { useCalModal } from '../../context/CalModalContext';
 
 // The usual review request looks like phishing, so people ignore it. The left
@@ -71,13 +72,13 @@ export default function ReviewCompare() {
                     <p className="mt-4 text-white/60 text-sm sm:text-base leading-relaxed">
                         I will walk you through how it works on the call.
                     </p>
-                    <button
+                    {BOOKING_ON && <button
                         onClick={openCalModal}
                         className="group mt-auto pt-8 self-start inline-flex items-center gap-2 text-brand-accent text-sm font-medium hover:opacity-80 transition-opacity"
                     >
                         Book a call to see it
                         <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
-                    </button>
+                    </button>}
                 </div>
             </div>
 

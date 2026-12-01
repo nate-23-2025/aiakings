@@ -1,4 +1,5 @@
 import { useLayoutEffect, useRef } from 'react';
+import { BOOKING_ON } from '../../config/booking';
 import { Link } from 'react-router-dom';
 import gsap from 'gsap';
 import { ArrowRight, ArrowUpRight, Cloud, Instagram, Network, ShieldCheck } from 'lucide-react';
@@ -69,6 +70,6 @@ export default function PartnerProof({ compact = false }) {
             <ul aria-label="Software platforms referenced on CompuSolutionX’s website">{PARTNER_TECHNOLOGIES.map(technology => <li key={technology.name}><div className={`pp-technology-mark is-${technology.mark}`}><img src={`/brands/partners/${technology.image}`} alt="" width="144" height="48" loading="lazy" decoding="async" /></div><span>{technology.name}</span></li>)}</ul>
         </div>
 
-        <div className="pp-footnote"><p>This experience belongs to CompuSolutionX. I agree the team, responsibilities, and access with you for your project.</p>{compact ? <Link to="/one-brain#partnership" className="pp-project-link">Explore the partnership<ArrowRight size={16} /></Link> : <button type="button" className="pp-project-link" onClick={() => openCalModal('developer')}>Discuss your AI project<ArrowRight size={16} /></button>}</div>
+        <div className="pp-footnote"><p>This experience belongs to CompuSolutionX. I agree the team, responsibilities, and access with you for your project.</p>{compact || !BOOKING_ON ? <Link to="/one-brain#partnership" className="pp-project-link">Explore the partnership<ArrowRight size={16} /></Link> : <button type="button" className="pp-project-link" onClick={() => openCalModal('developer')}>Discuss your AI project<ArrowRight size={16} /></button>}</div>
     </section>;
 }

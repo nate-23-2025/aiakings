@@ -1,4 +1,5 @@
 import { useLayoutEffect, useRef } from 'react';
+import { BOOKING_ON } from '../../config/booking';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { BUILDS } from '../../data/builds';
@@ -102,7 +103,7 @@ export default function ScreenGallery({ onBook }) {
                     <p className="text-2xl sm:text-3xl font-light text-white leading-tight">
                         Want one like these?
                     </p>
-                    <CTAButton size="md" onClick={onBook}>Book a 15-Minute Call</CTAButton>
+                    {BOOKING_ON && <CTAButton size="md" onClick={onBook}>Book a 15-Minute Call</CTAButton>}
                 </div>
             </div>
 

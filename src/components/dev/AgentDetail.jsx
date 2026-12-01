@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react';
+import { BOOKING_ON } from '../../config/booking';
 import { createPortal } from 'react-dom';
 import { X, Check, Lock } from 'lucide-react';
 import CTAButton from '../motion/CTAButton';
@@ -133,7 +134,7 @@ export default function AgentDetail({ agent, onClose, onBook }) {
                         {/* No booking button on confidential work: nothing should suggest the
                             details are available on a call. */}
                         <div className="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
-                            {!agent.confidential && (
+                            {BOOKING_ON && !agent.confidential && (
                                 <CTAButton size="md" onClick={book} className="w-full sm:w-auto">
                                     Talk to Me About One Like This
                                 </CTAButton>

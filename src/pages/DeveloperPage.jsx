@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { BOOKING_ON } from '../config/booking';
 import { Link, useLocation } from 'react-router-dom';
 import { Check, Plus, Lock } from 'lucide-react';
 import { useCalModal } from '../context/CalModalContext';
@@ -349,9 +350,9 @@ export default function DeveloperPage() {
                             I build an AI agent for a specific job, such as follow-ups, document preparation, or research. It works inside the tools you already use, with clear instructions and your approval where it matters.
                         </p>
                         <div className="focus-in flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-7" style={{ '--d': '0.22s' }}>
-                            <CTAButton size="md" glint onClick={openCalModal} className="w-full sm:w-auto">
+                            {BOOKING_ON && <CTAButton size="md" glint onClick={openCalModal} className="w-full sm:w-auto">
                                 Talk to Me About an Agent
-                            </CTAButton>
+                            </CTAButton>}
                             <a href="#built" onClick={jumpTo('built')} className="link-underline self-center sm:self-auto py-2 text-white/70 hover:text-white text-sm">
                                 See agents I have built <span className="bob">&darr;</span>
                             </a>
@@ -536,9 +537,9 @@ export default function DeveloperPage() {
                     </p>
                     <CallSteps className="mb-10 max-w-3xl" steps={CALL_STEPS} />
                     <div data-reveal className="w-full sm:w-auto">
-                        <CTAButton size="xl" halo glint onClick={openCalModal} className="w-full sm:w-auto">
+                        {BOOKING_ON && <CTAButton size="xl" halo glint onClick={openCalModal} className="w-full sm:w-auto">
                             Book a 15-Minute Call
-                        </CTAButton>
+                        </CTAButton>}
                     </div>
                     <p data-reveal className="mt-6 text-white/40 text-sm">
                         Or email <a href="mailto:nate@aiautomationkings.com" className="link-underline inline-block py-2 text-white/65 hover:text-white">nate@aiautomationkings.com</a>

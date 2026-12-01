@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react';
+import { BOOKING_ON } from '../config/booking';
 import { Link } from 'react-router-dom';
 import gsap from 'gsap';
 import { ArrowDown, ArrowRight } from 'lucide-react';
@@ -57,7 +58,7 @@ export default function MainLandingPage() {
                 <h1 className="focus-in" style={{ '--d': '.06s' }}>Get found. Get booked.<br /><span className="drama-text">Get your time back.</span></h1>
                 <p className="ux-home-lede focus-in" style={{ '--d': '.14s' }}>I build websites that help customers find you and AI systems that help your team get work done.</p>
                 <div className="ux-home-actions focus-in" style={{ '--d': '.22s' }}>
-                    <CTAButton onClick={openCalModal} glint>Book a Call</CTAButton>
+                    {BOOKING_ON && <CTAButton onClick={openCalModal} glint>Book a Call</CTAButton>}
                     <a href="#services-overview" onClick={seeServices} className="ux-text-link">Explore services<ArrowDown size={16} /></a>
                 </div>
                 <p className="ux-home-call-note">Tell me what you need. I will help you find a useful place to start.</p>
@@ -74,7 +75,7 @@ export default function MainLandingPage() {
                 <h2 id="home-call-title">What would you like<br /><span className="drama-text">to work better?</span></h2>
                 <p>A short conversation to understand what you need and whether I can help.</p>
                 <CallSteps steps={CALL_STEPS} className="mt-9 mb-9" />
-                <CTAButton onClick={openCalModal} size="xl" halo glint>Book a Call</CTAButton>
+                {BOOKING_ON && <CTAButton onClick={openCalModal} size="xl" halo glint>Book a Call</CTAButton>}
                 <a href="mailto:nate@aiautomationkings.com" className="ux-call-email">or email nate@aiautomationkings.com</a>
             </div>
         </section>

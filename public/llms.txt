@@ -22,7 +22,7 @@ The One Brain page follows a task through source information, draft preparation,
 
 ## Main
 
-- [Home](https://aiautomationkings.com/): Service overview, live website examples, a short illustrative AI workflow, and links to the three separate pages. General booking asks which service the visitor needs.
+- [Home](https://aiautomationkings.com/): Service overview, live website examples, a short illustrative AI workflow, and links to the three separate pages.
 - [Websites & Search](https://aiautomationkings.com/marketer): Websites, AI SEO, reviews, and phone answering for local service businesses.
 - [Custom AI Development](https://aiautomationkings.com/developer): Custom AI agents and development, with prior work and background.
 - [One Brain](https://aiautomationkings.com/one-brain): The complete interactive experience of tools, business knowledge, and daily work connected in one AI brain.
@@ -48,14 +48,9 @@ CompuSolutionX displays a 2022 Forbes Business Council membership badge, a Micro
 ## Contact
 
 - Email: nate@aiautomationkings.com
-- Book a 15-minute call about an AI system: https://cal.com/nate-mamo/ai-agent-call
 - Location: Houston, Texas.
 - Pricing is scoped on a call and is not published.
 
 ## Limits
 
 No business result, ranking position, or placement in an AI answer is guaranteed. No outbound lead generation, cold email service, social media management, or paid ads management is offered. Work starts with one scoped job, tested before it expands. Customer-facing messages and other consequential actions follow the approval rules agreed for that workflow.
-
-## Optional
-
-- Website and search calls use its existing booking calendar: https://api.aiautomationkings.com/widget/booking/qwkWGz8DTsKfVRuLkn88
