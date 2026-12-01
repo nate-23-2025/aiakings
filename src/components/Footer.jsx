@@ -89,7 +89,8 @@ export default function Footer() {
                     >
                         nate@aiautomationkings.com
                     </a>
-                    <p className="mt-4 opacity-50 text-sm">Houston, Texas.</p>
+                    <a href="tel:+18326601358" className="link-underline py-1 inline-block opacity-80 hover:opacity-100">(832) 660-1358</a>
+                    <address className="mt-2 not-italic opacity-60 text-sm leading-relaxed">16723 April Falls Trl<br />Houston, TX 77083</address>
                     <a href={NATE_INSTAGRAM.href} target="_blank" rel="noopener noreferrer" aria-label={`Nate Mamo on Instagram, ${NATE_INSTAGRAM.handle}`} className="site-social-link mt-4">
                         <Instagram size={18} aria-hidden="true" />{NATE_INSTAGRAM.handle}
                     </a>
