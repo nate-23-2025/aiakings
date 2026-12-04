@@ -1,5 +1,4 @@
 import { useLayoutEffect, useRef, useState } from 'react';
-import { BOOKING_ON } from '../../config/booking';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { ArrowDown, ArrowRight, Network } from 'lucide-react';
@@ -125,7 +124,7 @@ function OpenCopy({ onBook, onSee }) {
         <span className="sb-kicker">AI SYSTEMS FOR YOUR BUSINESS</span>
         <h1 id="sb-title">Every AI tool does one piece. <span className="drama-text">None of them know your business.</span></h1>
         <p>I build one AI brain that does, connected to the right tools and built around how your business runs.</p>
-        <div className="sb-actions">{BOOKING_ON && <button type="button" className="sb-button" onClick={onBook}>Book a call<ArrowRight size={16} /></button>}<button type="button" className="sb-text-btn" onClick={onSee}>See what goes into it<ArrowDown size={15} /></button></div>
+        <div className="sb-actions"><button type="button" className="sb-button" onClick={onBook}>Book a call<ArrowRight size={16} /></button><button type="button" className="sb-text-btn" onClick={onSee}>See what goes into it<ArrowDown size={15} /></button></div>
         <a className="sb-skip-example" href="/one-brain#crown-workflow">Skip to a workflow example<ArrowDown size={12} /></a>
     </>;
 }
@@ -134,7 +133,7 @@ function FinaleCopy({ onBook, onExplore }) {
     return <>
         <h2>It all comes together <span className="drama-text">in one AI brain.</span></h2>
         <p>Your automations, agents, pipeline, tools and team, all working from one memory of your business. You approve anything that matters.</p>
-        <div className="sb-actions">{BOOKING_ON && <button type="button" className="sb-button" onClick={onBook}>Book a call<ArrowRight size={16} /></button>}<button type="button" className="sb-text-btn" onClick={onExplore}>See how the brain works<ArrowDown size={15} /></button></div>
+        <div className="sb-actions"><button type="button" className="sb-button" onClick={onBook}>Book a call<ArrowRight size={16} /></button><button type="button" className="sb-text-btn" onClick={onExplore}>See how the brain works<ArrowDown size={15} /></button></div>
     </>;
 }
 

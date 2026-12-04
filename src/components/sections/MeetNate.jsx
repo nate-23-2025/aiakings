@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState, lazy, Suspense } from 'react';
-import { BOOKING_ON } from '../../config/booking';
 import { useCalModal } from '../../context/CalModalContext';
 import CTAButton from '../motion/CTAButton';
 import { Instagram } from 'lucide-react';
@@ -58,9 +57,9 @@ export default function MeetNate() {
                         </p>
                     </div>
                     <div data-reveal className="mt-9">
-                        {BOOKING_ON && <CTAButton size="md" onClick={openCalModal} className="w-full sm:w-auto">
+                        <CTAButton size="md" onClick={openCalModal} className="w-full sm:w-auto">
                             Book a Call With Me
-                        </CTAButton>}
+                        </CTAButton>
                         <a href={NATE_INSTAGRAM.href} target="_blank" rel="noopener noreferrer" aria-label={`Nate Mamo on Instagram, ${NATE_INSTAGRAM.handle}`} className="site-social-link mt-4">
                             <Instagram size={18} aria-hidden="true" />{NATE_INSTAGRAM.handle}
                         </a>

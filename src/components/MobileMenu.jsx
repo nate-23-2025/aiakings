@@ -1,5 +1,4 @@
 import { useEffect, useRef } from 'react';
-import { BOOKING_ON } from '../config/booking';
 import { createPortal } from 'react-dom';
 import { Link, useLocation } from 'react-router-dom';
 import gsap from 'gsap';
@@ -163,10 +162,10 @@ export default function MobileMenu({ open, onClose, returnFocusTo }) {
 
                 <div className="relative px-6 pb-10 flex flex-col gap-4">
                     <p data-mm="foot" className="text-sm leading-relaxed text-white/65">Tell me what you need. I will help you find a useful place to start.</p>
-                    {BOOKING_ON && <button data-mm="foot" type="button" onClick={book} className="cta-gold cta-glint relative isolate overflow-hidden w-full rounded-[2rem] bg-brand-accent text-brand-primary py-4 font-semibold text-base">
+                    <button data-mm="foot" type="button" onClick={book} className="cta-gold cta-glint relative isolate overflow-hidden w-full rounded-[2rem] bg-brand-accent text-brand-primary py-4 font-semibold text-base">
                         <span aria-hidden="true" className="cta-sheen" />
                         <span className="relative z-10">Book a Call</span>
-                    </button>}
+                    </button>
                     <div data-mm="foot" className="flex items-center justify-between gap-3 text-sm text-white/50">
                         <a href="mailto:nate@aiautomationkings.com" className="flex items-center gap-2 py-1">
                             <Mail size={14} /> nate@aiautomationkings.com

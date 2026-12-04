@@ -1,5 +1,4 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { BOOKING_ON } from '../config/booking';
 import { Link, useLocation } from 'react-router-dom';
 import { useCalModal } from '../context/CalModalContext';
 import CTAButton from './motion/CTAButton';
@@ -70,9 +69,9 @@ export default function Navbar() {
 
             {/* Desktop only. On a phone the hero button and the sticky bottom bar
                 already cover the action, and three gold buttons is noise. */}
-            {BOOKING_ON && <CTAButton size="sm" glow={false} onClick={openCalModal} className="hidden md:block">
+            <CTAButton size="sm" glow={false} onClick={openCalModal} className="hidden md:block">
                 Book a Call
-            </CTAButton>}
+            </CTAButton>
 
             {/* Phone only: opens the full-screen menu */}
             <button

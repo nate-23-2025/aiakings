@@ -1,5 +1,4 @@
 import { createElement, useEffect, useRef, useState } from 'react';
-import { BOOKING_ON } from '../../config/booking';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { createPortal } from 'react-dom';
 import { ArrowDown, ArrowRight, BookOpen, Brain, Check, CheckCheck, ChevronRight, CircleHelp, Command, Database, FileText, Library, LockKeyhole, Mail, MessageSquare, Mic, Network, Pause, Play, Plus, RotateCcw, Search, ShieldCheck, Sparkles, Users, Workflow, X } from 'lucide-react';
@@ -167,7 +166,7 @@ export default function CrownSystem() {
             </details>
             <BuildStory />
             <div id="crown-questions" className="cr-faq" style={{ scrollMarginTop: 110 }}><div><span className="cr-eyebrow">BEFORE THE BUILD</span><h3>Before you<br /><span className="drama-text">book a call.</span></h3></div><div>{CROWN_FAQ.map(f => <details key={f.q}><summary>{f.q}<Plus size={17} /></summary><p>{f.a}</p></details>)}</div></div>
-            <div className="cr-final"><Brain strokeWidth={1.2} /><span className="cr-eyebrow">START WITH ONE TASK</span><h3>Find your first<br /><span className="drama-text">AI workflow.</span></h3><p>Bring one task your team repeats.<br />I will help you decide what is worth automating.</p>{BOOKING_ON && <button type="button" className="cr-button" onClick={() => openCalModal('developer')}>Book a 15-minute call<ArrowRight size={17} /></button>}<small>Discuss the task, the tools, and a practical next step.</small></div>
+            <div className="cr-final"><Brain strokeWidth={1.2} /><span className="cr-eyebrow">START WITH ONE TASK</span><h3>Find your first<br /><span className="drama-text">AI workflow.</span></h3><p>Bring one task your team repeats.<br />I will help you decide what is worth automating.</p><button type="button" className="cr-button" onClick={() => openCalModal('developer')}>Book a 15-minute call<ArrowRight size={17} /></button><small>Discuss the task, the tools, and a practical next step.</small></div>
         </div>
         {modal && <CrownDialog modal={modal} onClose={() => setModal(null)} scenario={scenario} draft={draft} setDraft={editDraft} onApprove={approve} phase={phase} />}
     </section>;

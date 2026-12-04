@@ -1,5 +1,4 @@
 import { lazy, Suspense, useRef, useState } from 'react';
-import { BOOKING_ON } from '../../config/booking';
 import { Link } from 'react-router-dom';
 import { Check, ChevronDown } from 'lucide-react';
 import { useCalModal } from '../../context/CalModalContext';
@@ -203,7 +202,7 @@ export default function HomeDoors({ door, setDoor }) {
                                     If that is not you, say so on the call and I will tell you straight.
                                 </p>
                                 <div className="door-in mt-8 flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6" style={{ '--d': '0.6s' }}>
-                                    {BOOKING_ON && <CTAButton size="md" onClick={openCalModal} className="w-full sm:w-auto">Book a 15-Minute Call</CTAButton>}
+                                    <CTAButton size="md" onClick={openCalModal} className="w-full sm:w-auto">Book a 15-Minute Call</CTAButton>
                                     <Link to="/marketer" className="group link-underline self-center sm:self-auto text-white/70 hover:text-white text-sm">
                                         Explore Nate the Marketer <span className="inline-block transition-transform duration-300 group-hover:translate-x-1">&rarr;</span>
                                     </Link>
@@ -231,7 +230,7 @@ export default function HomeDoors({ door, setDoor }) {
                                     </button>
                                 </p>
                                 <div className="door-in mt-8 flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6" style={{ '--d': '0.65s' }}>
-                                    {BOOKING_ON && <CTAButton size="md" onClick={() => openCalModal('developer')} className="w-full sm:w-auto">Talk to Me About an Agent</CTAButton>}
+                                    <CTAButton size="md" onClick={() => openCalModal('developer')} className="w-full sm:w-auto">Talk to Me About an Agent</CTAButton>
                                     <Link to="/developer" className="group link-underline self-center sm:self-auto text-white/70 hover:text-white text-sm">
                                         Explore Nate the Dev <span className="inline-block transition-transform duration-300 group-hover:translate-x-1">&rarr;</span>
                                     </Link>

@@ -3,7 +3,6 @@ import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import StickyCTA from './components/StickyCTA';
 import DeferredOverlays from './components/DeferredOverlays';
-import { BOOKING_ON } from './config/booking';
 import ScrollProgress from './components/motion/ScrollProgress';
 import PointerFX from './components/motion/PointerFX';
 import AmbientLight from './components/motion/AmbientLight';
@@ -154,13 +153,13 @@ function App() {
             </main>
             <Footer />
           </div>
-          {BOOKING_ON && <StickyCTA />}
+          <StickyCTA />
           <Suspense fallback={null}><PageTransitions /></Suspense>
           <IntroOverlay />
           <ScrollProgress />
           <CinemaChapters />
           <PointerFX />
-          {BOOKING_ON && <DeferredOverlays />}
+          <DeferredOverlays />
           <Analytics />
         </QualFormProvider>
       </CalModalProvider>

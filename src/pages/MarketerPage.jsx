@@ -1,5 +1,4 @@
 import { useRef } from 'react';
-import { BOOKING_ON } from '../config/booking';
 import { Link } from 'react-router-dom';
 import { Check } from 'lucide-react';
 import { useCalModal } from '../context/CalModalContext';
@@ -246,9 +245,9 @@ export default function MarketerPage() {
                             No website? I build one, live in days. Have one? I make it something Google and AI can read, trust, and name. Then every call gets answered, and every job ends with a review request.
                         </p>
                         <div className="focus-in flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-7" style={{ '--d': '0.22s' }}>
-                            {BOOKING_ON && <CTAButton size="md" glint onClick={openCalModal} className="w-full sm:w-auto">
+                            <CTAButton size="md" glint onClick={openCalModal} className="w-full sm:w-auto">
                                 Book a Call
-                            </CTAButton>}
+                            </CTAButton>
                             <a href="#builds" onClick={jumpTo('builds')} className="link-underline self-center sm:self-auto py-2 text-white/70 hover:text-white text-sm">
                                 Or see sites I have built <span className="bob">&darr;</span>
                             </a>
@@ -349,9 +348,9 @@ export default function MarketerPage() {
                     <Rows items={BUILD} />
                     <div data-reveal className="mt-8 flex flex-col items-start gap-5">
                         <p className="text-white/30 text-xs italic">Hosted on Vercel or Netlify. Larger custom builds run on AWS.</p>
-                        {BOOKING_ON && <CTAButton size="md" onClick={openCalModal} className="w-full sm:w-auto">
+                        <CTAButton size="md" onClick={openCalModal} className="w-full sm:w-auto">
                             Book a Call
-                        </CTAButton>}
+                        </CTAButton>
                     </div>
                 </div>
             </section>
@@ -400,9 +399,9 @@ export default function MarketerPage() {
                     <MonthlyWork items={WORK} />
 
                     <div data-reveal className="mt-12">
-                        {BOOKING_ON && <CTAButton size="md" glow={false} onClick={openCalModal} className="w-full sm:w-auto whitespace-nowrap max-sm:px-6">
+                        <CTAButton size="md" glow={false} onClick={openCalModal} className="w-full sm:w-auto whitespace-nowrap max-sm:px-6">
                             See Where You Show Up Today
-                        </CTAButton>}
+                        </CTAButton>
                     </div>
                 </div>
             </section>
@@ -510,9 +509,9 @@ export default function MarketerPage() {
                     </p>
                     <CallSteps className="mb-10" />
                     <div data-reveal className="w-full sm:w-auto">
-                        {BOOKING_ON && <CTAButton size="xl" halo glint onClick={openCalModal} className="w-full sm:w-auto">
+                        <CTAButton size="xl" halo glint onClick={openCalModal} className="w-full sm:w-auto">
                             Book a Call
-                        </CTAButton>}
+                        </CTAButton>
                     </div>
                 </div>
             </section>
